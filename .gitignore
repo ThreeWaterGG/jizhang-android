@@ -1,0 +1,29 @@
+# Gradle / Android build output
+.gradle/
+.gradle-home/
+build/
+app/build/
+
+# Local Android tooling and downloads
+android-sdk/
+tools/
+downloads/
+.tmp/
+
+# Local machine configuration
+local.properties
+
+# Signing material
+*.jks
+*.keystore
+
+# Generated archives
+*.zip
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db

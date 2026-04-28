@@ -1,0 +1,45 @@
+<svg width="420" height="920" viewBox="0 0 420 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="920" fill="#F6EEE5"/>
+  <rect x="24" y="20" width="372" height="880" rx="36" fill="#FFF8F2" stroke="#E3D2C1"/>
+  <text x="48" y="78" fill="#5A3D2C" font-size="28" font-family="Arial, sans-serif" font-weight="700">Daily Ledger</text>
+  <text x="48" y="106" fill="#9A7860" font-size="14" font-family="Arial, sans-serif">Warm, quiet, focused on one quick action</text>
+
+  <rect x="48" y="136" width="324" height="136" rx="30" fill="#F3DFCB"/>
+  <circle cx="330" cy="176" r="18" fill="#D89B68"/>
+  <text x="72" y="176" fill="#9B7252" font-size="13" font-family="Arial, sans-serif">TODAY</text>
+  <text x="72" y="224" fill="#4B3527" font-size="38" font-family="Arial, sans-serif" font-weight="700">¥ 86.50</text>
+  <text x="72" y="250" fill="#8E6B53" font-size="13" font-family="Arial, sans-serif">Month total  ¥ 1,284.00</text>
+
+  <rect x="48" y="296" width="324" height="188" rx="28" fill="#FFFBF7" stroke="#F0E1D3"/>
+  <text x="68" y="334" fill="#4B3527" font-size="20" font-family="Arial, sans-serif" font-weight="700">Record expense</text>
+  <text x="68" y="354" fill="#9A7860" font-size="13" font-family="Arial, sans-serif">Fast input, date saved automatically</text>
+  <rect x="68" y="376" width="284" height="42" rx="14" fill="#F9F1E9"/>
+  <text x="84" y="402" fill="#B0957E" font-size="14" font-family="Arial, sans-serif">Item</text>
+  <rect x="68" y="430" width="284" height="42" rx="14" fill="#F9F1E9"/>
+  <text x="84" y="456" fill="#B0957E" font-size="14" font-family="Arial, sans-serif">Amount</text>
+  <rect x="68" y="496" width="284" height="18" rx="9" fill="#C7804B"/>
+  <text x="210" y="509" fill="#FFFFFF" font-size="12" font-family="Arial, sans-serif" text-anchor="middle">Save</text>
+
+  <text x="48" y="526" fill="#4B3527" font-size="20" font-family="Arial, sans-serif" font-weight="700">Low-frequency stats</text>
+  <rect x="48" y="546" width="72" height="34" rx="17" fill="#F0D8C0"/>
+  <text x="84" y="567" fill="#6B4A35" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">Today</text>
+  <rect x="130" y="546" width="78" height="34" rx="17" fill="#FFFBF7" stroke="#EAD7C7"/>
+  <text x="169" y="567" fill="#8E6B53" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">Month</text>
+  <rect x="218" y="546" width="62" height="34" rx="17" fill="#FFFBF7" stroke="#EAD7C7"/>
+  <text x="249" y="567" fill="#8E6B53" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">All</text>
+  <rect x="290" y="546" width="82" height="34" rx="17" fill="#FFFBF7" stroke="#EAD7C7"/>
+  <text x="331" y="567" fill="#8E6B53" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">Custom</text>
+
+  <rect x="48" y="598" width="324" height="78" rx="24" fill="#FFF6EE"/>
+  <text x="68" y="628" fill="#9A7860" font-size="13" font-family="Arial, sans-serif">Matched entries</text>
+  <text x="68" y="656" fill="#4B3527" font-size="22" font-family="Arial, sans-serif" font-weight="700">5</text>
+  <text x="234" y="628" fill="#9A7860" font-size="13" font-family="Arial, sans-serif">Total amount</text>
+  <text x="234" y="656" fill="#4B3527" font-size="22" font-family="Arial, sans-serif" font-weight="700">¥ 302</text>
+
+  <text x="48" y="718" fill="#4B3527" font-size="20" font-family="Arial, sans-serif" font-weight="700">Recent</text>
+  <rect x="48" y="738" width="324" height="78" rx="24" fill="#FFFBF7" stroke="#F0E1D3"/>
+  <text x="68" y="770" fill="#4B3527" font-size="16" font-family="Arial, sans-serif" font-weight="700">Lunch</text>
+  <text x="68" y="792" fill="#AA8A73" font-size="13" font-family="Arial, sans-serif">2026-04-20 12:40</text>
+  <rect x="286" y="756" width="66" height="32" rx="16" fill="#F2DFC9"/>
+  <text x="319" y="776" fill="#4B3527" font-size="14" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">¥ 28</text>
+</svg>

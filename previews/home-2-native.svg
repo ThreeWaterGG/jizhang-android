@@ -1,0 +1,55 @@
+<svg width="420" height="920" viewBox="0 0 420 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="920" fill="#EEF2F3"/>
+  <rect x="24" y="20" width="372" height="880" rx="36" fill="#F9FBFB" stroke="#D5DFE1"/>
+  <text x="48" y="72" fill="#17333A" font-size="16" font-family="Arial, sans-serif">MONDAY, APR 20</text>
+  <text x="48" y="108" fill="#17333A" font-size="30" font-family="Arial, sans-serif" font-weight="700">Overview</text>
+
+  <rect x="48" y="136" width="324" height="144" rx="30" fill="url(#grad)"/>
+  <text x="72" y="176" fill="#CDE8EB" font-size="14" font-family="Arial, sans-serif">Today's spending</text>
+  <text x="72" y="224" fill="#FFFFFF" font-size="40" font-family="Arial, sans-serif" font-weight="700">¥ 86.50</text>
+  <rect x="72" y="238" width="128" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="136" y="255" fill="#E7F6F8" font-size="12" font-family="Arial, sans-serif" text-anchor="middle">Month ¥ 1,284</text>
+  <rect x="210" y="238" width="96" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="258" y="255" fill="#E7F6F8" font-size="12" font-family="Arial, sans-serif" text-anchor="middle">7 entries</text>
+
+  <rect x="48" y="304" width="156" height="84" rx="24" fill="#FFFFFF"/>
+  <text x="68" y="336" fill="#6A7F84" font-size="13" font-family="Arial, sans-serif">Today</text>
+  <text x="68" y="370" fill="#17333A" font-size="24" font-family="Arial, sans-serif" font-weight="700">¥ 86.50</text>
+  <rect x="216" y="304" width="156" height="84" rx="24" fill="#FFFFFF"/>
+  <text x="236" y="336" fill="#6A7F84" font-size="13" font-family="Arial, sans-serif">This month</text>
+  <text x="236" y="370" fill="#17333A" font-size="24" font-family="Arial, sans-serif" font-weight="700">¥ 1,284</text>
+
+  <rect x="48" y="412" width="324" height="176" rx="28" fill="#FFFFFF"/>
+  <text x="68" y="448" fill="#17333A" font-size="20" font-family="Arial, sans-serif" font-weight="700">Quick add</text>
+  <rect x="68" y="468" width="284" height="42" rx="14" fill="#F1F6F7"/>
+  <text x="84" y="494" fill="#8AA0A4" font-size="14" font-family="Arial, sans-serif">Item</text>
+  <rect x="68" y="522" width="196" height="42" rx="14" fill="#F1F6F7"/>
+  <text x="84" y="548" fill="#8AA0A4" font-size="14" font-family="Arial, sans-serif">Amount</text>
+  <rect x="276" y="522" width="76" height="42" rx="14" fill="#1C6670"/>
+  <text x="314" y="548" fill="#FFFFFF" font-size="14" font-family="Arial, sans-serif" text-anchor="middle">Save</text>
+
+  <text x="48" y="626" fill="#17333A" font-size="20" font-family="Arial, sans-serif" font-weight="700">Summary</text>
+  <rect x="48" y="646" width="72" height="34" rx="17" fill="#CFE8EC"/>
+  <text x="84" y="667" fill="#17333A" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">Today</text>
+  <rect x="130" y="646" width="78" height="34" rx="17" fill="#FFFFFF"/>
+  <text x="169" y="667" fill="#62797E" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">Month</text>
+  <rect x="218" y="646" width="62" height="34" rx="17" fill="#FFFFFF"/>
+  <text x="249" y="667" fill="#62797E" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">All</text>
+  <rect x="48" y="696" width="324" height="74" rx="24" fill="#FFFFFF"/>
+  <text x="68" y="726" fill="#6A7F84" font-size="13" font-family="Arial, sans-serif">Matched entries</text>
+  <text x="68" y="754" fill="#17333A" font-size="22" font-family="Arial, sans-serif" font-weight="700">5</text>
+  <text x="244" y="726" fill="#6A7F84" font-size="13" font-family="Arial, sans-serif">Total amount</text>
+  <text x="244" y="754" fill="#17333A" font-size="22" font-family="Arial, sans-serif" font-weight="700">¥ 302</text>
+
+  <rect x="48" y="790" width="324" height="72" rx="24" fill="#FFFFFF"/>
+  <text x="68" y="820" fill="#17333A" font-size="16" font-family="Arial, sans-serif" font-weight="700">Lunch</text>
+  <text x="68" y="842" fill="#8AA0A4" font-size="13" font-family="Arial, sans-serif">12:40 PM</text>
+  <text x="336" y="830" fill="#17333A" font-size="16" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">¥ 28</text>
+
+  <defs>
+    <linearGradient id="grad" x1="48" y1="136" x2="372" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163E46"/>
+      <stop offset="1" stop-color="#2D7077"/>
+    </linearGradient>
+  </defs>
+</svg>

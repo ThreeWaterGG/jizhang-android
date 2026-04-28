@@ -1,0 +1,40 @@
+<svg width="420" height="920" viewBox="0 0 420 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="920" fill="#E9E3D7"/>
+  <rect x="22" y="18" width="376" height="884" rx="40" fill="#F8F2E9"/>
+  <text x="46" y="74" fill="#171411" font-size="13" font-family="Georgia, serif" letter-spacing="2">APRIL LEDGER</text>
+  <text x="46" y="126" fill="#171411" font-size="38" font-family="Georgia, serif" font-weight="700">Spend with</text>
+  <text x="46" y="166" fill="#171411" font-size="38" font-family="Georgia, serif" font-weight="700">intention.</text>
+  <text x="46" y="198" fill="#6B655C" font-size="14" font-family="Arial, sans-serif">A quieter finance app with stronger hierarchy and less clutter.</text>
+
+  <rect x="46" y="228" width="328" height="170" rx="32" fill="#171411"/>
+  <text x="70" y="268" fill="#C8B9A3" font-size="12" font-family="Arial, sans-serif" letter-spacing="2">TODAY'S OUTGOING</text>
+  <text x="70" y="334" fill="#FFF8EF" font-size="54" font-family="Georgia, serif" font-weight="700">¥86</text>
+  <text x="177" y="334" fill="#8F877A" font-size="22" font-family="Georgia, serif">.50</text>
+  <line x1="70" y1="354" x2="350" y2="354" stroke="#332D27"/>
+  <text x="70" y="382" fill="#A39A8D" font-size="14" font-family="Arial, sans-serif">This month  ¥1,284.00</text>
+  <text x="258" y="382" fill="#A39A8D" font-size="14" font-family="Arial, sans-serif">7 records</text>
+
+  <text x="46" y="446" fill="#171411" font-size="18" font-family="Arial, sans-serif" font-weight="700">Quick Capture</text>
+  <rect x="46" y="462" width="328" height="150" rx="30" fill="#EFE7DB"/>
+  <rect x="66" y="490" width="288" height="42" rx="16" fill="#F8F2E9"/>
+  <text x="84" y="516" fill="#9E968A" font-size="14" font-family="Arial, sans-serif">What did you pay for?</text>
+  <rect x="66" y="544" width="186" height="42" rx="16" fill="#F8F2E9"/>
+  <text x="84" y="570" fill="#9E968A" font-size="14" font-family="Arial, sans-serif">Amount</text>
+  <rect x="262" y="544" width="92" height="42" rx="16" fill="#171411"/>
+  <text x="308" y="570" fill="#FFF8EF" font-size="14" font-family="Arial, sans-serif" text-anchor="middle">Add</text>
+
+  <text x="46" y="656" fill="#171411" font-size="18" font-family="Arial, sans-serif" font-weight="700">Smart Views</text>
+  <rect x="46" y="672" width="94" height="38" rx="19" fill="#171411"/>
+  <text x="93" y="696" fill="#FFF8EF" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">Today</text>
+  <rect x="148" y="672" width="100" height="38" rx="19" fill="#EFE7DB"/>
+  <text x="198" y="696" fill="#5D584E" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">This month</text>
+  <rect x="256" y="672" width="118" height="38" rx="19" fill="#EFE7DB"/>
+  <text x="315" y="696" fill="#5D584E" font-size="13" font-family="Arial, sans-serif" text-anchor="middle">Custom range</text>
+
+  <rect x="46" y="736" width="156" height="108" rx="28" fill="#E1D5C6"/>
+  <text x="66" y="772" fill="#6B655C" font-size="13" font-family="Arial, sans-serif">Records</text>
+  <text x="66" y="822" fill="#171411" font-size="34" font-family="Georgia, serif" font-weight="700">5</text>
+  <rect x="218" y="736" width="156" height="108" rx="28" fill="#D9CAB7"/>
+  <text x="238" y="772" fill="#6B655C" font-size="13" font-family="Arial, sans-serif">Total</text>
+  <text x="238" y="822" fill="#171411" font-size="34" font-family="Georgia, serif" font-weight="700">¥302</text>
+</svg>
